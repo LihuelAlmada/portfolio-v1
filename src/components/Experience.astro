@@ -1,0 +1,55 @@
+---
+import ExperienceItem from "./ExperienceItem.astro"
+const EXPERIENCIE = [
+{
+    date: "May 2024 - Now",
+    title: "FullStack Engineer − Diveria",
+    description:
+      "In charge of a mobile project in React Native",
+    link: "https://www.diveria.com/",
+  },
+  {
+    date: "Februaty 2023 - now",
+    title: "Mobile Developer − Dooiu - Part Time",
+    description:
+      `
+      - In charge of a mobile project in React Native
+      - Team Lead of a web project in Next.js with Payload
+      `,
+    link: "https://dooiu.com/",
+  },
+  {
+    date: "Februaty 2023 - May 2024",
+    title: "Tech Lead  − Waia",
+    description:
+      `
+      - Application development in React Native
+      - In charge of deploying all android and ios apps on their corresponding platforms
+      - Teach agile methodologies (scrum/kanban) used together with the main project leaders to be aligned
+      `,
+      link: "https://waia.ar/",
+  },
+  {
+    date: "April 2016 - April 2023",
+    title: "Assistant Teacher  − UAI",
+    description:
+      "Managing all projects carried out in one subject of the university, called NarrativasLab. Students developed a game from a text or book proposed by the teachers",
+  },
+  {
+    date: "April 2022 - Februaty 2023",
+    title: "Software Engineer  − NTT Data",
+    description:
+      "Application development in React Native - Deploy Android and IOS apps on their corresponding platforms - Evolution of the Frontend project, developed in Next.js x React",
+  },
+]
+---
+
+<ol class="relative border-s border-gray-200 ml-3">
+  {
+    EXPERIENCIE.map((experiencie) => (
+      <li class="mb-10 ms-4">
+        <ExperienceItem {...experiencie} />
+      </li>
+    ))
+  }
+</ol>

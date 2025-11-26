@@ -1,24 +1,95 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Header from '../components/Header.astro';
-import Badge from '../components/Badge.astro'
+import Layout from "../layouts/Layout.astro"
+import Badge from "../components/Badge.astro"
+import SectionContainer from "../components/SectionContainer.astro"
+import LinkedInIcon from "../components/icons/LinkedIn.astro"
+import SocialPill from "../components/SocialPill.astro"
+import GitHubIcon from "../components/icons/GitHub.astro"
+import MailIcon from "../components/icons/Mail.astro"
+import DownloadIcon from "../components/icons/Download.astro"
+import Experience from "../components/Experience.astro"
+import Briefcase from "../components/icons/Briefcase.astro"
+import CodeIcon from "../components/icons/Code.astro"
+import Projects from "../components/Projects.astro"
 ---
 
-<Layout title="Lihuel Almada">
-	<main>
-		<Header />
-		<h1
+<Layout
+  title="Lihuel Portfolio - Web and Mobile Developer and Programmer"
+  description="Hire Lihuel to create your web or mobile application. Web Developer and Content Creator. Specialized in creating unique applications."
+>
+  <main class="px-4">
+    <SectionContainer class="py-44 pb-32">
+      <img
+        class="rounded-full size-12 mb-4"
+        src="/ALMADA_LIHUEL_SANTIAGO.webp"
+        alt="photo"
+      />
+      <h1
         class="text-gray-900 dark:text-white text-3xl md:text-4xl lg:text-5xl font-bold flex flex-row gap-x-4 pb-6 lg:pb-10"
       >
-        Hey, soy midudev <a
-          href="https://linkedin.com/in/midudev"
+        Hey, I'm Lihuel Almada <a
+          href="https://linkedin.com/in/lihuel-almada"
           target="_blank"
           rel="noopener"
           class="flex justify-center items-center"
         >
-          <Badge>Disponible para trabajar</Badge>
+          <Badge>Available to work</Badge>
         </a>
       </h1>
-	</main>
-</Layout>
+      <h2
+        class="text-xl lg:text-2xl text-balance max-w-[700px] text-black dark:text-white"
+      >
+        <span
+          class="text-yellow-800 dark:text-yellow-200"
+        >
+          Web and mobile developer</span
+        >
+         <span class="text-red-800 dark:text-red-200">
+          From Rosario, Argentina</span
+        >.
+        <span class="text-sky-800 dark:text-sky-200"
+          >Specialized in creating unique applications.</span
+        >
+      </h2>
 
+      <nav class="flex gap-4 mt-8 flex-wrap">
+        <SocialPill href="https://linkedin.com/in/lihuel-almada">
+          <LinkedInIcon class="size-4 md:size-6" />
+           LinkedIn
+        </SocialPill>
+        <SocialPill href="https://github.com/LihuelAlmada">
+          <GitHubIcon class="size-4 md:size-6" />
+           GitHub
+        </SocialPill>
+        <SocialPill href="mailto:lihuel.almada@gmail.com">
+          <MailIcon class="size-4 md:size-6" />
+          lihuel.almada@gmail.com
+        </SocialPill>
+        <SocialPill href="/CV Lihuel Almada - Fullstack Engineer.pdf" download="CV_Lihuel_Almada.pdf">
+          <DownloadIcon class="size-4 md:size-6" />
+          Download CV
+        </SocialPill>
+      </nav>
+    </SectionContainer>
+
+    <SectionContainer id="experiencia">
+      <h2
+        class="text-3xl font-semibold mb-6 flex gap-x-3 items-center text-black/80 dark:text-white/80"
+      >
+        <Briefcase class="size-7" />
+         Experiencia laboral
+      </h2>
+      <Experience />
+    </SectionContainer>
+
+    <SectionContainer id="proyectos">
+      <h2
+        class="text-3xl font-semibold mb-6 flex gap-x-3 items-center text-black/80 dark:text-white/80"
+      >
+        <CodeIcon class="size-7" />
+         Proyectos
+      </h2>
+      <Projects />
+    </SectionContainer>
+  </main>
+</Layout>

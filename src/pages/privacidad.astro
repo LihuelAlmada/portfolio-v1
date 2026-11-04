@@ -1,0 +1,60 @@
+---
+import Layout from "../layouts/Layout.astro"
+import SectionContainer from "../components/SectionContainer.astro"
+
+const email = "lihuel.almada@gmail.com"
+const sectionClass = "mt-8 mb-3 text-2xl font-semibold text-black/80 dark:text-white/80"
+---
+
+<Layout
+  title="Política de privacidad - Lihuel Almada"
+  description="Cómo Lihuel Almada trata los datos personales en este sitio y en sus recordatorios por WhatsApp."
+>
+  <main class="px-4">
+    <SectionContainer class="pt-16">
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">
+        Política de privacidad
+      </h1>
+      <p class="mt-2 text-sm opacity-70">Última actualización: 4 de noviembre de 2026</p>
+
+      <h2 class={sectionClass}>Quién es el responsable</h2>
+      <p>
+        Lihuel Almada, de Rosario, Argentina, es responsable de este sitio y del servicio de
+        recordatorios descripto abajo. Podés escribir a
+        <a class="underline" href={`mailto:${email}`}>{email}</a>.
+      </p>
+
+      <h2 class={sectionClass}>Este sitio</h2>
+      <p>
+        El sitio no tiene formularios, cuentas de usuario ni herramientas de analítica propias. Vercel
+        y Cloudflare lo alojan y distribuyen, y pueden procesar datos técnicos de la visita, como la
+        dirección IP. Si escribís por mail, tus datos se usan para responderte.
+      </p>
+
+      <h2 class={sectionClass}>Recordatorios por WhatsApp</h2>
+      <p>
+        Lihuel Almada usa la plataforma de WhatsApp Business de Meta para enviarse recordatorios
+        personales de pagos y vencimientos. Solo se envían a números que los hayan pedido. Hoy no se
+        ofrecen a otras personas.
+      </p>
+      <p class="mt-3">
+        Para enviarlos se procesan el número de teléfono, el contenido de los mensajes, las respuestas
+        y el estado de entrega. Estos datos pasan por Meta, Supabase y un servidor de automatización
+        alojado en Hostinger.
+      </p>
+
+      <h2 class={sectionClass}>Uso y conservación</h2>
+      <p>
+        Los datos se usan solo para prestar estos servicios. No se venden ni se usan para publicidad.
+        Se conservan mientras hagan falta para esos fines o mientras una obligación legal lo exija.
+      </p>
+
+      <h2 class={sectionClass}>Tus derechos</h2>
+      <p>
+        Podés pedir acceso, corrección o eliminación de tus datos, o dejar de recibir mensajes,
+        escribiendo al mail de arriba. En Argentina, la autoridad de control es la Agencia de Acceso a
+        la Información Pública.
+      </p>
+    </SectionContainer>
+  </main>
+</Layout>

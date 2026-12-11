@@ -1,0 +1,56 @@
+---
+import Layout from "../../../layouts/Layout.astro"
+import SectionContainer from "../../../components/SectionContainer.astro"
+
+const sectionClass = "mt-8 mb-3 text-2xl font-semibold text-black/80 dark:text-white/80"
+---
+
+<Layout
+  title="Neon Dodge: Afterglow - Lihuel Almada"
+  description="Remaster de Neon Dodge (2015), rehecho desde cero en Rust. Esquivá cuadrados de neón en 61 niveles."
+>
+  <main class="px-4">
+    <SectionContainer class="pt-16">
+      <a href="/#proyectos" class="text-sm opacity-70 hover:underline">← Proyectos</a>
+      <h1 class="mt-4 text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">
+        Neon Dodge: Afterglow
+      </h1>
+      <p class="mt-2 text-lg text-sky-800 dark:text-sky-200">
+        Remaster de Neon Dodge, el juego que publicamos en 2015 con Juan Ignacio Hernandez.
+      </p>
+
+      <img
+        class="mt-8 rounded shadow-2xl shadow-white/10 aspect-video object-cover w-full"
+        src="/projects/neon-dodge-afterglow.jpg"
+        alt="El logo de Neon Dodge: Afterglow en el menú del juego"
+      />
+
+      <h2 class={sectionClass}>El juego</h2>
+      <p>
+        Movés una bola de luz con el dedo y esquivás cuadrados de neón hasta llegar a la meta. Tiene
+        61 niveles: un tutorial, una campaña en tres dificultades (difícil, extremo y challenge) y un
+        modo survival para ver cuánto aguantás.
+      </p>
+      <p class="mt-3">
+        Afterglow rehace el juego desde cero en Rust, con los mismos niveles, la música original y
+        menús nuevos.
+      </p>
+
+      <h2 class={sectionClass}>Dónde jugarlo</h2>
+      <p>Próximamente en Google Play para Android.</p>
+
+      <h2 class={sectionClass}>Créditos</h2>
+      <ul class="list-disc pl-6 space-y-1">
+        <li>Diseño y desarrollo: Lihuel Almada.</li>
+        <li>Juego original: Juan Ignacio Hernandez.</li>
+        <li>Música del juego original: Lihuel Almada y Juan Willems.</li>
+      </ul>
+
+      <h2 class={sectionClass}>Privacidad</h2>
+      <p>
+        El juego no recopila ni comparte datos personales. Más detalles en la
+        <a class="underline" href="/proyectos/neon-dodge-afterglow/privacidad">política de privacidad</a>.
+      </p>
+    </SectionContainer>
+  </main>
+</Layout>

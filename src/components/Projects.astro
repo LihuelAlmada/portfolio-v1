@@ -1,57 +1,56 @@
 ---
-import NextJS from "./icons/NextJS.astro"
-import Tailwind from "./icons/Tailwind.astro"
-
 const TAGS = {
-  NEXT: {
-    name: "Next.js",
-    class: "bg-black text-white",
-    icon: NextJS,
+  RUST: {
+    name: "Rust",
+    class: "bg-[#8a3a12] text-white",
   },
-  TAILWIND: {
-    name: "Tailwind CSS",
-    class: "bg-[#003159] text-white",
-    icon: Tailwind,
+  ANDROID: {
+    name: "Android",
+    class: "bg-[#0b5f3a] text-white",
+  },
+  GAME: {
+    name: "Juego",
+    class: "bg-[#0a3d5c] text-white",
   },
 }
 const PROJECTS = [
   {
-    title: "SVGL - A beautiful library with SVG logos",
+    title: "Neon Dodge: Afterglow",
     description:
-      "Created from scratch with Next.js and Tailwind CSS. It's a library with SVG logos from the most popular brands. Optimized for SEO and performance.",
-    link: "https://svgl.vercel.app/",
-    github: "https://github.com/pheralb/svgl",
-    image: "/projects/buenos-vientos.webp",
-    tags: [TAGS.NEXT, TAGS.TAILWIND],
+      "Remaster de Neon Dodge, el juego que publicamos en 2015 con Juan Ignacio Hernandez, rehecho desde cero en Rust. Esquivá cuadrados de neón en 61 niveles: tutorial, campaña en tres dificultades y survival. Próximamente en Google Play.",
+    link: "/proyectos/neon-dodge-afterglow",
+    image: "/projects/neon-dodge-afterglow.jpg",
+    tags: [TAGS.GAME, TAGS.RUST, TAGS.ANDROID],
   },
 ]
 ---
 
 {
-  PROJECTS.map(({ image, title, description, tags }) => (
-    <article class="flex flex-col gap-y-2 hover:scale-[1.02] transition-transform duration-300">
-      <h3 class="text-2xl font-semibold text-yellow-800 dark:text-yellow-200 mb-2">
-        {title}
-      </h3>
-      <p class="text-lg mb-4 text-pretty">{description}</p>
-      <ul class="flex gap-x-2 flex-row mb-2">
-        {tags.map((tag) => (
-          <li>
-            <span
-              class={`flex gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2 border border-white/10`}
-            >
-              <tag.icon class="size-4" />
-              {tag.name}
-            </span>
-          </li>
-        ))}
-      </ul>
-      <img
-        loading="lazy"
-        class="rounded shadow-2xl shadow-white/10 aspect-video object-cover w-full"
-        src={image}
-        alt={`Captura de pantalla del proyecto ${title}`}
-      />
-    </article>
+  PROJECTS.map(({ image, title, description, tags, link }) => (
+    <a href={link} class="block">
+      <article class="flex flex-col gap-y-2 hover:scale-[1.02] transition-transform duration-300">
+        <h3 class="text-2xl font-semibold text-yellow-800 dark:text-yellow-200 mb-2">
+          {title}
+        </h3>
+        <p class="text-lg mb-4 text-pretty">{description}</p>
+        <ul class="flex gap-x-2 flex-row mb-2">
+          {tags.map((tag) => (
+            <li>
+              <span
+                class={`flex gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2 border border-white/10`}
+              >
+                {tag.name}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <img
+          loading="lazy"
+          class="rounded shadow-2xl shadow-white/10 aspect-video object-cover w-full"
+          src={image}
+          alt={`Captura de pantalla del proyecto ${title}`}
+        />
+      </article>
+    </a>
   ))
 }
